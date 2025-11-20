@@ -1,0 +1,14 @@
+# 1. Ignorar TODO por defecto (archivos y carpetas)
+*
+
+# 2. ¡IMPORTANTE! Permitir entrar en todas las subcarpetas para buscar
+!*/
+
+# 3. Rescatar (Des-ignorar) los tipos de archivo que quieres
+!*.ipynb
+!*.py
+!.gitignore
+
+# 4. Rescatar la carpeta scans completa y su contenido
+!scans/
+!scans/**
